@@ -1,3 +1,5 @@
+This is a ReadMe file for the project GeorgianGovernment_fakeaccounts. The project contains a list of fake accounts, employed by the Government of Georgia in its propaganda efforts in the context of the "Law of Foreign Agents" in 2024.
+
 # GeorgianGovernment_fakeaccounts
 
 1. Open the attached .xlsx file
